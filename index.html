@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="eyebrow"></p>
+      <h1>Job Portal</h1>
+      <p class="hero-subtitle">Find your next role with a cleaner, faster, and more visual job dashboard.</p>
+      <div class="hero-stats">
+        <div class="stat-chip">6 Active Listings</div>
+        <div class="stat-chip">Smart Filters</div>
+        <div class="stat-chip">Quick Save Board</div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls-panel">
+      <section class="controls">
+        <input type="text" id="searchInput" placeholder="Search by title, company, or location" />
+
+        <select id="locationFilter">
+          <option value="all">All Locations</option>
+        </select>
+
+        <select id="roleFilter">
+          <option value="all">All Roles</option>
+        </select>
+      </section>
+    </section>
+
+    <section class="list-panel">
+      <h2>Available Jobs</h2>
+      <div id="jobCount" class="meta"></div>
+      <div id="jobsGrid" class="jobs-grid"></div>
+    </section>
+
+    <section class="list-panel saved-panel">
+      <h2>Saved Jobs</h2>
+      <div id="savedCount" class="meta"></div>
+      <div id="savedJobsGrid" class="jobs-grid"></div>
+    </section>
+  </main>
+
+  <script src="dist/script.js"></script>
+</body>
+</html>
+
